@@ -110,17 +110,17 @@
       "successRate": 0.2
     },
     {
-      "code": "SMS",
+      "code": "EXCLUSIVE",
       "description": "Storeus coupon code 2026 | 15% off sitewide",
       "successRate": 0.2
     },
     {
-      "code": "971",
+      "code": "RIYADH",
       "description": "Storeus coupon code 2026 | 15% off sitewide",
       "successRate": 0.2
     },
     {
-      "code": "DISCLOSURE",
+      "code": "AIR",
       "description": "Storeus coupon code 2026 | 15% off sitewide",
       "successRate": 0.2
     }
@@ -142,7 +142,7 @@
       "successRate": 0.8
     },
     {
-      "code": "ALC56",
+      "code": "ALC59",
       "description": "Noon Discount Codes & Coupons 2026 | Up to 80% in UAE",
       "successRate": 0.8
     },
@@ -189,11 +189,6 @@
       "successRate": 0.9
     },
     {
-      "code": "100",
-      "description": "Trendyol Discount Codes & Coupons 2026 | Verified Up to 90%",
-      "successRate": 0.9
-    },
-    {
       "code": "KIKO",
       "description": "Trendyol Discount Codes & Coupons 2026 | Verified Up to 90%",
       "successRate": 0.9
@@ -205,6 +200,11 @@
     },
     {
       "code": "126",
+      "description": "Trendyol Discount Codes & Coupons 2026 | Verified Up to 90%",
+      "successRate": 0.9
+    },
+    {
+      "code": "206",
       "description": "Trendyol Discount Codes & Coupons 2026 | Verified Up to 90%",
       "successRate": 0.9
     }
@@ -241,12 +241,12 @@
       "successRate": 0.2
     },
     {
-      "code": "100",
+      "code": "EXCLUSIVE",
       "description": "BabyStore online | 10% BabyStore coupon codes UAE",
       "successRate": 0.2
     },
     {
-      "code": "SMS",
+      "code": "RIYADH",
       "description": "BabyStore online | 10% BabyStore coupon codes UAE",
       "successRate": 0.2
     }
